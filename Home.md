@@ -1,4 +1,4 @@
-Welcome to the react-starter-toolkit wiki!
+# Welcome to the react-starter-toolkit wiki!
 
 Basé sur Create React App et le Design System Agent Axa
 
