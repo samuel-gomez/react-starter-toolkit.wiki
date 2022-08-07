@@ -1,0 +1,5 @@
+- corriger les codesmells
+- migrer les pages faciles en TS
+- migrer les helpers en TS
+- mettre le hook des modals en shared
+- mettre à jour les dependances npm
