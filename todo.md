@@ -17,3 +17,5 @@
   - lien vers storybook
   - lien vers zero height
 - ajouter un scroll to top
+- ajouter du fading entre les pages (pacing)
+- mettre le header en sticky
