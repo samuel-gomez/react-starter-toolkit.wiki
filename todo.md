@@ -1,7 +1,3 @@
-MIGRATION TS
-- members
-- search
-
 CI
 - mettre en place cypress
 - ajouter un script de nettoyage (lister les fichiers à nettoyer)
