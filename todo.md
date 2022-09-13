@@ -1,6 +1,6 @@
 CI
 - mettre en place cypress
-- ajouter un script de nettoyage (lister les fichiers à nettoyer)
+- ajouter une documentation pour supprimer la démo
 
 LIBRARIES
 - react hook form (virer mvvalidation)
