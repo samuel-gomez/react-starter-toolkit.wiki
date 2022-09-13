@@ -2,9 +2,6 @@ CI
 - mettre en place cypress
 - ajouter une documentation pour supprimer la démo
 
-LIBRARIES
-- react hook form (virer mvvalidation)
-
 DEMOS
 - faire une démo pour chaque composant du toolkit
 - Développer ou trouver un package permettant de modifier les props d'un composant
