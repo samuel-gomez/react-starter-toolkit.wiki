@@ -16,6 +16,7 @@ DEMOS
 AMELIORATIONS COMPOSANTS
 - mettre le header en sticky
 - ajouter un timer sur les notifications + ajouter du style au bouton refetch
+- Modifier EnvironmentProvider pour supprimer l'import dynamique par le fetch 
 
 AJOUT DE COMPOSANTS
 - ajouter un scroll to top
