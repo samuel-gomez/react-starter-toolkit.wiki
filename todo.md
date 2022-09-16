@@ -1,6 +1,7 @@
 CI
 - mettre en place cypress
 - ajouter une documentation pour supprimer la démo
+- Remplacer le package OIDC par @axa-fr/react-oidc
 
 DEMOS
 - faire une démo pour chaque composant du toolkit
